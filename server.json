@@ -1,0 +1,17 @@
+{
+  "name": "com.rfqmind/mcp-server",
+  "title": "RFQMind Industrial Sourcing MCP Server",
+  "description": "Remote MCP server for RFQMind (rfqmind.com) \u2014 B2B industrial product discovery, L1-L3 supplier verification, and structured RFQ drafting.",
+  "version": "0.1.0",
+  "homepage": "https://rfqmind.com/developers",
+  "repository": {
+    "url": "https://github.com/fly0pants/rfqmind-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://mcp.rfqmind.com/mcp"
+    }
+  ]
+}
